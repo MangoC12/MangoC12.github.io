@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Xi Wang's Homepage"
+title: ""
 author_profile: true
 redirect_from: 
   - /about/
@@ -8,19 +8,19 @@ redirect_from:
 ---
 
 ## About
-======
+
 I am Xi Wang, an MScR student in Biomedical Sciences in the University of Edinburgh, with research interests in AI for medical imaging, computational biology, and translational biomedical research. My recent work focuses on deep learning for chest CT analysis, especially pneumonia pathogen classification, lung segmentation, and interpretable AI for clinical applications.
 
 I am broadly interested in applying computational methods to important problems in healthcare and biology, including medical imaging, multimodal learning, and data-driven biomedical discovery.
 
 ## News
-======
+
 - 2026.3
 - 2025.9
 - 2023.9 Join in 
 
 ## Education
-======
+
 - **University of Edinburgh – Zhejiang University Institute**  
   MScR in Biomedical Sciences (Bioinformatics Track)
 
@@ -31,7 +31,7 @@ I am broadly interested in applying computational methods to important problems 
   BSc in Plant Protection
 
 ## Research Experience
-======
+
 - **AI-based CT Imaging Analysis and Treatment-Risk Prediction for NSCLC**
   - Ying Chi Lab, Zhejiang University–University of Edinburgh Joint Institute
 - Aim: To develop deep learning–based models that predict treatment stratification and therapeutic risk for non-small-cell lung cancer (NSCLC) patients using multi-center CT imaging data and complementary clinical attributes.
@@ -58,7 +58,7 @@ I am broadly interested in applying computational methods to important problems 
   - Integrated genomic and transcriptomic outputs to assist the lab’s investigation of the evolutionary origins, maintenance, and phenotypic divergence underlying moth melanism (e.g. Conducted quality control, normalization, clustering, and visualization of Hyphantria cunea single-cell RNA-seq datasets).
 
 ## Internships
-======
+
 - **Hangzhou Tengzhan Technology Co., Ltd.**
   Game Division, AI Product Intern
   - Participated in the end-to-end development of AI-driven gaming products, including user research, feature design, large language model (LLM) optimization, and market deployment.
@@ -69,7 +69,7 @@ I am broadly interested in applying computational methods to important problems 
   - Led a 7-member team of faculty and students in planning scientific outreach content and managing platform operations; published 359 articles, achieved over 30,000 views within one year, gained 1,350+ new followers, and produced a top-performing post with 4,918 reads and 7,072 shares, significantly increasing platform engagement.
 
 ## Honors and Awards
-======
+
 - 17th “Challenge Cup” National Undergraduate Science & Technology Competition
   - National Silver Award (Top 0.1%)
   - Title: Investigation of Tropical Agriculture Development in Hainan and Industrialization Models.
