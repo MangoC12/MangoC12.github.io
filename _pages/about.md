@@ -18,14 +18,12 @@ I am broadly interested in applying computational methods to important problems 
 
 ## Education
 
-- **University of Edinburgh – Zhejiang University Institute**  
-  MScR in Biomedical Sciences (Bioinformatics Track)
+- *Sep. 2025 – Aug. 2026*, MScR in Biomedical Sciences (Bioinformatics Track), University of Edinburgh – Zhejiang University Institute
 
-- **University of Chinese Academy of Sciences**  
-  PhD-Track Master Program in Zoology (Withdrawn)
-  
-- **Hainan University**  
-  BSc in Plant Protection
+- *Sep. 2023 – Aug. 2025*, PhD-Track Master Program in Zoology (Withdrawn), University of Chinese Academy of Sciences
+
+- *Sep. 2019 – Jun. 2023*, BSc in Plant Protection (Elite Talent Program), Hainan University
+
 
 ## Research Experience
 
