@@ -28,26 +28,26 @@ I am broadly interested in applying computational methods to important problems 
 ## Research Experience
 
 - **AI-based CT Imaging Analysis and Treatment-Risk Prediction for NSCLC**
-  - Ying Chi Lab, Zhejiang University–University of Edinburgh Joint Institute
-- Aim: To develop deep learning–based models that predict treatment stratification and therapeutic risk for non-small-cell lung cancer (NSCLC) patients using multi-center CT imaging data and complementary clinical attributes.
-- Contributions:
+  Ying Chi Lab, Zhejiang University–University of Edinburgh Joint Institute
+  **Aim:** To develop deep learning–based models that predict treatment stratification and therapeutic risk for non-small-cell lung cancer (NSCLC) patients using multi-center CT imaging data and complementary clinical attributes.
+ ** Contributions:**
   - Developed of the full AI pipeline, including dataset curation, preprocessing, model design, training, evaluation, and deployment.
   - Built, optimized, and systematically compared multiple deep learning architectures (ResNet, DenseNet, ViT/Transformer-based) to evaluate their ability to learn clinically relevant CT imaging features and improve treatment-risk prediction performance.
   - Investigated multimodal integration strategies combining imaging and demographic/clinical features to improve predictive power and interpretability.
   - Designed a web-based inference interface enabling clinicians to upload CT scans and receive real-time predictive outputs.
 
 - **Epigenetic Regulation in Mosquito–Pathogen Interactions**
-  - Wang Sibao Lab, CAS Center for Excellence in Molecular Plant Sciences
-- Aim: To investigate the epigenetic regulatory mechanisms underlying interactions between Anopheles stephensi and entomopathogenic fungi, with the goal of advancing biocontrol strategies and contributing to malaria prevention.
-- Contributions:
+  Wang Sibao Lab, CAS Center for Excellence in Molecular Plant Sciences
+  **Aim:** To investigate the epigenetic regulatory mechanisms underlying interactions between Anopheles stephensi and entomopathogenic fungi, with the goal of advancing biocontrol strategies and contributing to malaria prevention.
+ ** Contributions:**
   - Constructed high-virulence fungal strains for mosquito biocontrol and performed targeted knockout of epigenetic modification–related genes.
   - Conducted both topical (cuticle-based) infection assays and oral infection experiments to evaluate fungal pathogenicity and host susceptibility.
   - Performed essential molecular and infection-related assays, including survival curve analysis, qPCR quantification, DNA/RNA extraction and protein expression profiling.
 
 - **Genomic Evolution and Adaptive Mechanisms**
-  - Zhan Shuai Lab, CAS Center for Excellence in Molecular Plant Sciences
-- Aim: To investigate the genetic basis and evolutionary dynamics of moth melanism (Ectropis grisescens) under weak natural selection by analyzing whole-genome variants and transcriptional profiles, with the goal of understanding how color-morph differentiation is maintained across populations.
-- Contributions:
+  Zhan Shuai Lab, CAS Center for Excellence in Molecular Plant Sciences
+ ** Aim: **To investigate the genetic basis and evolutionary dynamics of moth melanism (Ectropis grisescens) under weak natural selection by analyzing whole-genome variants and transcriptional profiles, with the goal of understanding how color-morph differentiation is maintained across populations.
+  **Contributions:**
   - Processed whole-genome sequencing data of Ectropis grisescens, including SNP calling, variant filtering, and preparation of high-confidence genotype datasets for downstream evolutionary analyses.
   - Performed population genetic structure analysis using PCA and ADMIXTURE to assess genetic differentiation between melanistic and non-melanistic populations and to support inference of color-morph maintenance mechanisms.
   - Integrated genomic and transcriptomic outputs to assist the lab’s investigation of the evolutionary origins, maintenance, and phenotypic divergence underlying moth melanism (e.g. Conducted quality control, normalization, clustering, and visualization of Hyphantria cunea single-cell RNA-seq datasets).
