@@ -41,19 +41,36 @@
     "vendor/font-awesome/solid",
     "vendor/font-awesome/brands"
 ;
+
+/* Light mode */
 .author__interests {
-  background: #f3f4f6;
+  background: #f3f4f6 !important;
+  color: #111827 !important;
   padding: 15px;
   border-radius: 10px;
   margin-top: 15px;
+  margin-bottom: 22px;
 }
 
+/* Dark mode */
+html[data-theme="dark"] .author__interests {
+  background: #1f2937 !important;
+  color: #f9fafb !important;
+}
+
+/* 标题 */
 .author__interests h4 {
-  margin-top: 0;
-  font-size: 1.1em;
+  margin: 0 0 10px 0;
+  font-size: 1.05em;
+  font-weight: 600;
 }
 
+/* 列表 */
 .author__interests ul {
   padding-left: 18px;
-  margin-bottom: 0;
+  margin: 0;
+}
+
+.author__interests li {
+  margin-bottom: 6px;
 }
