@@ -1,56 +1,86 @@
 ---
 permalink: /
-title: "Academic Pages is a ready-to-fork GitHub Pages template for academic personal websites"
+title: "Xi Wang's Homepage"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. Incidentally, these same features make it a great template for anyone that needs to show off a professional template!
-
- You can fork [this template](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and Markdown files, add your own PDFs and other content, and have your own site for free, with no ads!
-
-A data-driven personal website
+## About
 ======
-Like many other Jekyll-based GitHub Pages templates, Academic Pages makes you separate the website's content from its form. The content & metadata of your website are in structured Markdown files, while various other files constitute the theme, specifying how to transform that content & metadata into HTML pages. You keep these various Markdown (.md), YAML (.yml), HTML, and CSS files in a public GitHub repository. Each time you commit and push an update to the repository, the [GitHub pages](https://pages.github.com/) service creates static HTML pages based on these files, which are hosted on GitHub's servers free of charge.
+I am Xi Wang, an MScR student in Biomedical Sciences in the University of Edinburgh, with research interests in AI for medical imaging, computational biology, and translational biomedical research. My recent work focuses on deep learning for chest CT analysis, especially pneumonia pathogen classification, lung segmentation, and interpretable AI for clinical applications.
 
-Many of the features of dynamic content management systems (like Wordpress) can be achieved in this fashion, using a fraction of the computational resources and with far less vulnerability to hacking and DDoSing. You can also modify the theme to your heart's content without touching the content of your site. If you get to a point where you've broken something in Jekyll/HTML/CSS beyond repair, your Markdown files describing your talks, publications, etc. are safe. You can rollback the changes or even delete the repository and start over - just be sure to save the Markdown files! You can also write scripts that process the structured data on the site, such as [this one](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb) that analyzes metadata in pages about talks to display [a map of every location you've given a talk](https://academicpages.github.io/talkmap.html).
+I am broadly interested in applying computational methods to important problems in healthcare and biology, including medical imaging, multimodal learning, and data-driven biomedical discovery.
 
-For those users that need more advanced functionality, the template also supports the following popular tools:
-- [MathJax](https://www.mathjax.org/) for mathematical equations
-- [Mermaid](https://mermaid.js.org/) for diagraming
-- [Plotly](https://plotly.com/javascript/) for plotting
-
-Getting started
+## News
 ======
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Fork [this template](https://github.com/academicpages/academicpages.github.io) by clicking the "Use this template" button in the top right. 
-1. Go to the repository's settings (rightmost item in the tabs that start with "Code", should be below "Unwatch"). Rename the repository "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and create content & metadata (see below -- also see [this set of diffs](https://archive.is/3TPas) showing what files were changed to set up [an example site](https://getorg-testacct.github.io) for a user with the username "getorg-testacct")
-1. Upload any files (like PDFs, .zip files, etc.) to the files/ directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
+- 2026.3
+- 2025.9
+- 2023.9 Join in 
 
-Site-wide configuration
-------
-The main configuration file for the site is in the base directory in [_config.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_config.yml), which defines the content in the sidebars and other site-wide features. You will need to replace the default variables with ones about yourself and your site's github repository. The configuration file for the top menu is in [_data/navigation.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_data/navigation.yml). For example, if you don't have a portfolio or blog posts, you can remove those items from that navigation.yml file to remove them from the header. 
+## Education
+======
+- **University of Edinburgh – Zhejiang University Institute**  
+  MScR in Biomedical Sciences (Bioinformatics Track)
 
-Create content & metadata
-------
-For site content, there is one Markdown file for each type of content, which are stored in directories like _publications, _talks, _posts, _teaching, or _pages. For example, each talk is a Markdown file in the [_talks directory](https://github.com/academicpages/academicpages.github.io/tree/master/_talks). At the top of each Markdown file is structured data in YAML about the talk, which the theme will parse to do lots of cool stuff. The same structured data about a talk is used to generate the list of talks on the [Talks page](https://academicpages.github.io/talks), each [individual page](https://academicpages.github.io/talks/2012-03-01-talk-1) for specific talks, the talks section for the [CV page](https://academicpages.github.io/cv), and the [map of places you've given a talk](https://academicpages.github.io/talkmap.html) (if you run this [python file](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.py) or [Jupyter notebook](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb), which creates the HTML for the map based on the contents of the _talks directory).
+- **University of Chinese Academy of Sciences**  
+  PhD-Track Master Program in Zoology (Withdrawn)
+  
+- **Hainan University**  
+  BSc in Plant Protection
 
-**Markdown generator**
+## Research Experience
+======
+- **AI-based CT Imaging Analysis and Treatment-Risk Prediction for NSCLC**
+  - Ying Chi Lab, Zhejiang University–University of Edinburgh Joint Institute
+- Aim: To develop deep learning–based models that predict treatment stratification and therapeutic risk for non-small-cell lung cancer (NSCLC) patients using multi-center CT imaging data and complementary clinical attributes.
+- Contributions:
+  - Developed of the full AI pipeline, including dataset curation, preprocessing, model design, training, evaluation, and deployment.
+  - Built, optimized, and systematically compared multiple deep learning architectures (ResNet, DenseNet, ViT/Transformer-based) to evaluate their ability to learn clinically relevant CT imaging features and improve treatment-risk prediction performance.
+  - Investigated multimodal integration strategies combining imaging and demographic/clinical features to improve predictive power and interpretability.
+  - Designed a web-based inference interface enabling clinicians to upload CT scans and receive real-time predictive outputs.
 
-The repository includes [a set of Jupyter notebooks](https://github.com/academicpages/academicpages.github.io/tree/master/markdown_generator
-) that converts a CSV containing structured data about talks or presentations into individual Markdown files that will be properly formatted for the Academic Pages template. The sample CSVs in that directory are the ones I used to create my own personal website at stuartgeiger.com. My usual workflow is that I keep a spreadsheet of my publications and talks, then run the code in these notebooks to generate the Markdown files, then commit and push them to the GitHub repository.
+- **Epigenetic Regulation in Mosquito–Pathogen Interactions**
+  - Wang Sibao Lab, CAS Center for Excellence in Molecular Plant Sciences
+- Aim: To investigate the epigenetic regulatory mechanisms underlying interactions between Anopheles stephensi and entomopathogenic fungi, with the goal of advancing biocontrol strategies and contributing to malaria prevention.
+- Contributions:
+  - Constructed high-virulence fungal strains for mosquito biocontrol and performed targeted knockout of epigenetic modification–related genes.
+  - Conducted both topical (cuticle-based) infection assays and oral infection experiments to evaluate fungal pathogenicity and host susceptibility.
+  - Performed essential molecular and infection-related assays, including survival curve analysis, qPCR quantification, DNA/RNA extraction and protein expression profiling.
 
-How to edit your site's GitHub repository
-------
-Many people use a git client to create files on their local computer and then push them to GitHub's servers. If you are not familiar with git, you can directly edit these configuration and Markdown files directly in the github.com interface. Navigate to a file (like [this one](https://github.com/academicpages/academicpages.github.io/blob/master/_talks/2012-03-01-talk-1.md) and click the pencil icon in the top right of the content preview (to the right of the "Raw | Blame | History" buttons). You can delete a file by clicking the trashcan icon to the right of the pencil icon. You can also create new files or upload files by navigating to a directory and clicking the "Create new file" or "Upload files" buttons. 
+- **Genomic Evolution and Adaptive Mechanisms**
+  - Zhan Shuai Lab, CAS Center for Excellence in Molecular Plant Sciences
+- Aim: To investigate the genetic basis and evolutionary dynamics of moth melanism (Ectropis grisescens) under weak natural selection by analyzing whole-genome variants and transcriptional profiles, with the goal of understanding how color-morph differentiation is maintained across populations.
+- Contributions:
+  - Processed whole-genome sequencing data of Ectropis grisescens, including SNP calling, variant filtering, and preparation of high-confidence genotype datasets for downstream evolutionary analyses.
+  - Performed population genetic structure analysis using PCA and ADMIXTURE to assess genetic differentiation between melanistic and non-melanistic populations and to support inference of color-morph maintenance mechanisms.
+  - Integrated genomic and transcriptomic outputs to assist the lab’s investigation of the evolutionary origins, maintenance, and phenotypic divergence underlying moth melanism (e.g. Conducted quality control, normalization, clustering, and visualization of Hyphantria cunea single-cell RNA-seq datasets).
 
-Example: editing a Markdown file for a talk
-![Editing a Markdown file for a talk](/images/editing-talk.png)
+## Internships
+======
+- **Hangzhou Tengzhan Technology Co., Ltd.**
+  Game Division, AI Product Intern
+  - Participated in the end-to-end development of AI-driven gaming products, including user research, feature design, large language model (LLM) optimization, and market deployment.
+  - Developed and optimized 25+ AI agents using prompt engineering and LLM tuning. Built dashboards and A/B tests to evaluate model behavior and guide iterative improvements. Improved user retention by 18% through data-driven refinement of AI interaction flows.
 
-For more info
-------
-More info about configuring Academic Pages can be found in [the guide](https://academicpages.github.io/markdown/), the [growing wiki](https://github.com/academicpages/academicpages.github.io/wiki), and you can always [ask a question on GitHub](https://github.com/academicpages/academicpages.github.io/discussions). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful.
+- **“Tropical Plant Protection” Science Communication WeChat Account**
+  Content Lead
+  - Led a 7-member team of faculty and students in planning scientific outreach content and managing platform operations; published 359 articles, achieved over 30,000 views within one year, gained 1,350+ new followers, and produced a top-performing post with 4,918 reads and 7,072 shares, significantly increasing platform engagement.
+
+## Honors and Awards
+======
+- 17th “Challenge Cup” National Undergraduate Science & Technology Competition
+  - National Silver Award (Top 0.1%)
+  - Title: Investigation of Tropical Agriculture Development in Hainan and Industrialization Models.
+  - Contributions: data analysis, project presentation.
+
+- 6th China International “Internet+” Innovation & Entrepreneurship Competition
+  - National Bronze Award (Top 1%)
+  - Title: Intelligent Path-Planning Disinfection Vehicle
+  - Contributions: image data scraping, visual model training, intelligent path-planning algorithm development, and project presentation.
+
+- He Kang Agricultural Education Scholarship
+- University-Level Scholarships (2019, 2020, 2021)
+- Outstanding Youth League Cadre、Excellent Student Leader、Outstanding Youth League Media Contributor
+  
