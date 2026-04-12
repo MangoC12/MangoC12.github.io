@@ -27,40 +27,40 @@ I am broadly interested in applying computational methods to important problems 
 
 ## Research Experience
 
-- **AI-based CT Imaging Analysis and Treatment-Risk Prediction for NSCLC**
-  Ying Chi Lab, Zhejiang University–University of Edinburgh Joint Institute
-  **Aim:** To develop deep learning–based models that predict treatment stratification and therapeutic risk for non-small-cell lung cancer (NSCLC) patients using multi-center CT imaging data and complementary clinical attributes.
- ** Contributions:**
+- **AI-based CT Imaging Analysis and Treatment-Risk Prediction for NSCLC**<br>
+  Ying Chi Lab, Zhejiang University–University of Edinburgh Joint Institute<br>
+  **Aim:** To develop deep learning–based models that predict treatment stratification and therapeutic risk for non-small-cell lung cancer (NSCLC) patients using multi-center CT imaging data and complementary clinical attributes.  <br>
+ ** Contributions:**<br>
   - Developed of the full AI pipeline, including dataset curation, preprocessing, model design, training, evaluation, and deployment.
   - Built, optimized, and systematically compared multiple deep learning architectures (ResNet, DenseNet, ViT/Transformer-based) to evaluate their ability to learn clinically relevant CT imaging features and improve treatment-risk prediction performance.
   - Investigated multimodal integration strategies combining imaging and demographic/clinical features to improve predictive power and interpretability.
   - Designed a web-based inference interface enabling clinicians to upload CT scans and receive real-time predictive outputs.
 
-- **Epigenetic Regulation in Mosquito–Pathogen Interactions**
-  Wang Sibao Lab, CAS Center for Excellence in Molecular Plant Sciences
-  **Aim:** To investigate the epigenetic regulatory mechanisms underlying interactions between Anopheles stephensi and entomopathogenic fungi, with the goal of advancing biocontrol strategies and contributing to malaria prevention.
- ** Contributions:**
+- **Epigenetic Regulation in Mosquito–Pathogen Interactions**<br>
+  Wang Sibao Lab, CAS Center for Excellence in Molecular Plant Sciences<br>  
+  **Aim:** To investigate the epigenetic regulatory mechanisms underlying interactions between Anopheles stephensi and entomopathogenic fungi, with the goal of advancing biocontrol strategies and contributing to malaria prevention.<br>
+ ** Contributions:**<br>
   - Constructed high-virulence fungal strains for mosquito biocontrol and performed targeted knockout of epigenetic modification–related genes.
   - Conducted both topical (cuticle-based) infection assays and oral infection experiments to evaluate fungal pathogenicity and host susceptibility.
   - Performed essential molecular and infection-related assays, including survival curve analysis, qPCR quantification, DNA/RNA extraction and protein expression profiling.
 
-- **Genomic Evolution and Adaptive Mechanisms**
-  Zhan Shuai Lab, CAS Center for Excellence in Molecular Plant Sciences
- ** Aim: **To investigate the genetic basis and evolutionary dynamics of moth melanism (Ectropis grisescens) under weak natural selection by analyzing whole-genome variants and transcriptional profiles, with the goal of understanding how color-morph differentiation is maintained across populations.
-  **Contributions:**
+- **Genomic Evolution and Adaptive Mechanisms**<br>
+  Zhan Shuai Lab, CAS Center for Excellence in Molecular Plant Sciences<br>
+ ** Aim: **To investigate the genetic basis and evolutionary dynamics of moth melanism (Ectropis grisescens) under weak natural selection by analyzing whole-genome variants and transcriptional profiles, with the goal of understanding how color-morph differentiation is maintained across populations.<br>
+  **Contributions:**<br>
   - Processed whole-genome sequencing data of Ectropis grisescens, including SNP calling, variant filtering, and preparation of high-confidence genotype datasets for downstream evolutionary analyses.
   - Performed population genetic structure analysis using PCA and ADMIXTURE to assess genetic differentiation between melanistic and non-melanistic populations and to support inference of color-morph maintenance mechanisms.
   - Integrated genomic and transcriptomic outputs to assist the lab’s investigation of the evolutionary origins, maintenance, and phenotypic divergence underlying moth melanism (e.g. Conducted quality control, normalization, clustering, and visualization of Hyphantria cunea single-cell RNA-seq datasets).
 
 ## Internships
 
-- **Hangzhou Tengzhan Technology Co., Ltd.**
-  Game Division, AI Product Intern
+- **Hangzhou Tengzhan Technology Co., Ltd.**<br>
+  Game Division, AI Product Intern<br>
   - Participated in the end-to-end development of AI-driven gaming products, including user research, feature design, large language model (LLM) optimization, and market deployment.
   - Developed and optimized 25+ AI agents using prompt engineering and LLM tuning. Built dashboards and A/B tests to evaluate model behavior and guide iterative improvements. Improved user retention by 18% through data-driven refinement of AI interaction flows.
 
-- **“Tropical Plant Protection” Science Communication WeChat Account**
-  Content Lead
+- **“Tropical Plant Protection” Science Communication WeChat Account**<br>
+  Content Lead<br>
   - Led a 7-member team of faculty and students in planning scientific outreach content and managing platform operations; published 359 articles, achieved over 30,000 views within one year, gained 1,350+ new followers, and produced a top-performing post with 4,918 reads and 7,072 shares, significantly increasing platform engagement.
 
 ## Honors and Awards
