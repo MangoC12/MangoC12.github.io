@@ -23,7 +23,7 @@ repository               : "MangoC12/MangoC12.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.png.jpg"
   name             : "Xi Wang"
   pronouns         : "She/her" # example: "she/her"  
   bio              : "MScR Student"
