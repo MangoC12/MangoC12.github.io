@@ -20,6 +20,16 @@
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
   </div>
 
+  <div class="author__interests">
+  <h3>Research Interests</h3>
+  <ul>
+    <li>AI for Medical Imaging</li>
+    <li>Computational Biology</li>
+    <li>Deep Learning in Healthcare</li>
+    <li>Multimodal Biomedical Data</li>
+  </ul>
+</div>
+  
   <div class="author__urls-wrapper">
     <button class="btn btn--inverse">Follow</button>
     <ul class="author__urls social-icons">
@@ -37,15 +47,6 @@
         <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].email_label | default: "Email" }}</a></li>
       {% endif %}
       
-      <div class="author__interests">
-  <h3>Research Interests</h3>
-  <ul>
-    <li>AI for Medical Imaging</li>
-    <li>Computational Biology</li>
-    <li>Deep Learning in Healthcare</li>
-    <li>Multimodal Biomedical Data</li>
-  </ul>
-</div>
 
       <!-- Font Awesome and Academicons icons / Academic websites -->
       {% if author.academia %}
