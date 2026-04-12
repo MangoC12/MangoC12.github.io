@@ -12,9 +12,9 @@ I am Xi Wang, an MScR student in Biomedical Sciences in the University of Edinbu
 I am broadly interested in applying computational methods to important problems in healthcare and biology, including medical imaging, multimodal learning, and data-driven biomedical discovery.
 
 ## News
-- **Sep 2025**: Joined the [Ying Chi](https://person.zju.edu.cn/H123027)'s Lab at the University of Edinburgh ([University of Edinburgh – Zhejiang University Institute](https://zje.zju.edu.cn/main.htm)), starting my research on **AI-driven medical imaging**. Looking forward to bridging computational methods with real clinical problems.
-- **Nov 2023**: Joined the [Sibao Wang](http://www.cemps.cas.cn/sourcedb/zw/zjrc/201812/t20181219_5218243.html)'s Lab at the [University of Chinese Academy of Sciences](https://cemps.cas.cn/), working on **host–pathogen interaction and epigenetic regulation**. This was my first experience combining wet-lab experiments with computational analysis.
-- **Jul 2023**: Joined the [Shuai Zhan](https://cemps.cas.cn/sourcedb/zw/zjrc/201812/t20181219_5218230.html)'s Lab at the [University of Chinese Academy of Sciences](https://cemps.cas.cn/), focusing on **population genomics and single-cell RNA-seq analysis**. A fascinating introduction to evolutionary biology and large-scale biological data.
+- **Sep 2025**: Joined the [Ying Chi](https://person.zju.edu.cn/H123027)'s Lab at the University of Edinburgh (University of Edinburgh – Zhejiang University Institute), starting my research on **AI-driven medical imaging**. Looking forward to bridging computational methods with real clinical problems.
+- **Nov 2023**: Joined the [Sibao Wang](http://www.cemps.cas.cn/sourcedb/zw/zjrc/201812/t20181219_5218243.html)'s Lab at the University of Chinese Academy of Sciences, working on **host–pathogen interaction and epigenetic regulation**. This was my first experience combining wet-lab experiments with computational analysis.
+- **Jul 2023**: Joined the [Shuai Zhan](https://cemps.cas.cn/sourcedb/zw/zjrc/201812/t20181219_5218230.html)'s Lab at the University of Chinese Academy of Sciences, focusing on **population genomics and single-cell RNA-seq analysis**. A fascinating introduction to evolutionary biology and large-scale biological data.
 
 ## Education
 
