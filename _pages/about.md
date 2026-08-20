@@ -18,7 +18,7 @@ I am broadly interested in applying computational methods to important problems 
 
 ## Education
 
-- *Sep. 2025 – Aug. 2026*, MScR in Biomedical Sciences (Bioinformatics Track), University of Edinburgh – Zhejiang University Institute
+- *Sep. 2025 – Aug. 2026*, MScR in Biomedical Sciences (Computational biology, AI4S), University of Edinburgh – Zhejiang University Institute
 
 - *Sep. 2023 – Aug. 2025*, PhD-Track Master Program in Zoology (Bioinformatics), University of Chinese Academy of Sciences
 
